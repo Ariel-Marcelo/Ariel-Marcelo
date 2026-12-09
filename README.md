@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ariel Pillajo</h1>
-<h3 align="center">A passionate full-stack & mobile developer from Ecuador</h3>
+<h3 align="center">A passionate full-stack developer from Ecuador</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=ariel-marcelo&label=Profile%20views&color=0e75b6&style=flat" alt="ariel-marcelo" />
